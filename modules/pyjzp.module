@@ -1,0 +1,9 @@
+#!name=片羽集 会员解锁
+#!desc=片羽集照片日记 会员信息解锁（小火箭模块）
+#!author=@liul0ng / 转换：Codex
+
+[Script]
+片羽集会员 = type=http-response,pattern=^https:\/\/lentoapp\.com:8091\/getUserMemberShipInfo,requires-body=1,script-path=https://cdn.jsdelivr.net/gh/jk0226/script-modules@main/scripts/pyjzp.js
+
+[MITM]
+hostname = %APPEND% lentoapp.com
