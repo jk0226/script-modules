@@ -1,0 +1,12 @@
+#!name=片羽集 调试版
+#!desc=命中接口时弹通知，用于排查小火箭拦截问题
+#!author=@liul0ng / 调试：Codex
+
+[General]
+force-http-engine-hosts = %APPEND% lentoapp.com:8091
+
+[Script]
+片羽集调试 = type=http-response,pattern=^https:\/\/lentoapp\.com:8091\/,requires-body=1,max-size=-1,script-path=https://cdn.jsdelivr.net/gh/jk0226/script-modules@main/scripts/pyjzp-debug.js
+
+[MITM]
+hostname = %APPEND% lentoapp.com:8091
