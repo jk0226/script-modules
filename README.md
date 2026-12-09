@@ -1,6 +1,6 @@
 # script-modules
 
-Shadowrocket 模块与脚本，供个人使用。
+Shadowrocket 模块与脚本，供个人使用。模块由 Script Hub 转换生成。
 
 ## 模块列表
 

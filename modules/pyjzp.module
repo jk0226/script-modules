@@ -1,9 +1,9 @@
 #!name=片羽集 会员解锁
-#!desc=片羽集照片日记 会员信息解锁（小火箭模块）
-#!author=@liul0ng
+#!desc=照片日记会员信息解锁（Script Hub 转换）
 
 [Script]
-片羽集会员 = type=http-response, pattern=^https:\/\/lentoapp\.com:8091\/getUserMemberShipInfo, script-path=https://raw.githubusercontent.com/jk0226/script-modules/main/scripts/pyjzp.js, requires-body=true, max-size=-1, timeout=60
+pyjzp = type=http-response, pattern=^https:\/\/lentoapp\.com:8091\/getUserMemberShipInfo, script-path=https://raw.githubusercontent.com/jk0226/script-modules/main/scripts/pyjzp.js, requires-body=true, max-size=-1, timeout=60
 
 [MITM]
 hostname = %APPEND% lentoapp.com:8091
+
